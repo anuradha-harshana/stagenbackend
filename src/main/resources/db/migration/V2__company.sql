@@ -11,7 +11,6 @@
 --   projects / defects tables (see views at the bottom).
 -- =============================================================================
 
-BEGIN;
 
 -- -----------------------------------------------------------------------------
 -- Company profile & branding
@@ -299,4 +298,3 @@ FROM defects d
          LEFT JOIN users su        ON su.id = d.assigned_supervisor_id
          LEFT JOIN user_profiles sp ON sp.user_id = su.id;
 
-COMMIT;

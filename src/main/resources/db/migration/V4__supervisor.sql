@@ -9,7 +9,6 @@
 --     tenant_documents.json, supervisor profile / certifications data
 -- =============================================================================
 
-BEGIN;
 
 -- -----------------------------------------------------------------------------
 -- Supervisor profile & certifications
@@ -221,4 +220,3 @@ FROM project_assignments a
          JOIN projects p ON p.id = a.project_id
 WHERE a.role = 'supervisor';
 
-COMMIT;

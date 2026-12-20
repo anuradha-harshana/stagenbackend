@@ -11,7 +11,6 @@
 --       defects live in the common "defects" table)
 -- =============================================================================
 
-BEGIN;
 
 -- -----------------------------------------------------------------------------
 -- Customer-only preferences (privacy, billing, AI notifications)
@@ -159,4 +158,3 @@ SELECT
     GREATEST(round((w.expires_on - current_date) / 365.25, 1), 0)           AS years_left
 FROM warranties w;
 
-COMMIT;

@@ -9,7 +9,6 @@
 --     data/company-management/reports.json
 -- =============================================================================
 
-BEGIN;
 
 -- -----------------------------------------------------------------------------
 -- Governance settings (licence, alert thresholds, security, escalation)
@@ -195,4 +194,3 @@ FROM projects p
          LEFT JOIN project_assignments a ON a.project_id = p.id AND a.role = 'supervisor'
 GROUP BY p.company_id, COALESCE(p.region, 'Unknown');
 
-COMMIT;

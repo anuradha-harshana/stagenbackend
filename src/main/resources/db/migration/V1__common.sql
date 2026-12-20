@@ -19,7 +19,6 @@
 -- uses in the JSON files, so the data layer can switch without value mapping.
 -- =============================================================================
 
-BEGIN;
 
 CREATE EXTENSION IF NOT EXISTS pgcrypto;   -- gen_random_uuid()
 CREATE EXTENSION IF NOT EXISTS citext;     -- case-insensitive emails
@@ -500,4 +499,3 @@ CREATE TRIGGER trg_stage_rollup
     AFTER INSERT OR UPDATE OF progress, status, weight OR DELETE ON project_stages
     FOR EACH ROW EXECUTE FUNCTION trg_stage_after_change();
 
-COMMIT;
