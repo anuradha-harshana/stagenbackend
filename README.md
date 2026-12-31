@@ -10,7 +10,7 @@ docker compose up -d      # PostgreSQL on localhost:5432 (db/user/password: stag
 ```
 
 On startup Flyway applies `src/main/resources/db/migration` (V1–V6). Settings and their
-environment variables are in `src/main/resources/application.properties`; see `.env.example`.
+environment variables are in `src/main/resources/application.properties`; put your own values in `.env` (see `docs/plan/README.md`, section 7).
 
 Health check: `GET /actuator/health`
 
